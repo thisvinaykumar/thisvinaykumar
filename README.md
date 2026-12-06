@@ -54,11 +54,11 @@ An edge-computing workforce OS and multi-tenant ERP by Opsx Apex Pvt. Ltd. → [
 ### ✍️ Latest from Vinay Kumar on Medium
 
 <!-- BLOG-POST-LIST:START -->
+- [The Deep Copy Question and Nine More JavaScript Interview Answers That Need an Update](https://medium.com/@thisvinaykumar/the-deep-copy-question-and-nine-more-javascript-interview-answers-that-need-an-update-9fad7507a469?source=rss-e184dbcd37f7------2)
 - [If AI Solved Coding, Why Is My Software Still the Same? My Answer From a Year of Bugs](https://blog.devgenius.io/if-ai-solved-coding-why-is-my-software-still-the-same-my-answer-from-a-year-of-bugs-f36eca8c6bae?source=rss-e184dbcd37f7------2)
 - [Parallel AI Coding Agents: A Git Worktree Isolates Files, Not the Server](https://blog.devgenius.io/parallel-ai-coding-agents-a-git-worktree-isolates-files-not-the-server-fe877ae3f8ac?source=rss-e184dbcd37f7------2)
 - [“Round This to Two Decimals.” Three Common JavaScript Answers Lose a Paisa on 1.005.](https://javascript.plainenglish.io/round-this-to-two-decimals-three-common-javascript-answers-lose-a-paisa-on-1-005-6b5139e234fb?source=rss-e184dbcd37f7------2)
 - [Every PO Line Had Its Total. Grand Total Said 0.00. Three Angular Signal Bugs.](https://medium.com/@thisvinaykumar/every-po-line-had-its-total-grand-total-said-0-00-three-angular-signal-bugs-cf553a0eb0bb?source=rss-e184dbcd37f7------2)
-- [On a Hard Reload, Our Angular Guard Saw modules: []. Empty Meant Allow Everything.](https://medium.com/@thisvinaykumar/on-a-hard-reload-our-angular-guard-saw-modules-empty-meant-allow-everything-a57bde6d05c6?source=rss-e184dbcd37f7------2)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles on Medium](https://medium.com/@thisvinaykumar)
