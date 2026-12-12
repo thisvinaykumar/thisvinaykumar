@@ -54,11 +54,11 @@ An edge-computing workforce OS and multi-tenant ERP by Opsx Apex Pvt. Ltd. → [
 ### ✍️ Latest from Vinay Kumar on Medium
 
 <!-- BLOG-POST-LIST:START -->
+- [Why Rows Show Through Above a Sticky Header, and Why z-index Will Not Fix It](https://towardsdev.com/why-rows-show-through-above-a-sticky-header-and-why-z-index-will-not-fix-it-37551ae34f23?source=rss-e184dbcd37f7------2)
 - [Where AI Coding Productivity Stops: A Year of Bugs That Were Never Slow to Type](https://blog.devgenius.io/if-ai-solved-coding-why-is-my-software-still-the-same-my-answer-from-a-year-of-bugs-f36eca8c6bae?source=rss-e184dbcd37f7------2)
 - [What a Git Worktree Leaves Shared When Several AI Coding Agents Run at Once](https://blog.devgenius.io/parallel-ai-coding-agents-a-git-worktree-isolates-files-not-the-server-fe877ae3f8ac?source=rss-e184dbcd37f7------2)
 - [How to Round a Number to Two Decimals in JavaScript Without Losing a Paisa on 1.005](https://javascript.plainenglish.io/round-this-to-two-decimals-three-common-javascript-answers-lose-a-paisa-on-1-005-6b5139e234fb?source=rss-e184dbcd37f7------2)
 - [Every PO Line Had Its Total. Grand Total Said 0.00. Three Angular Signal Bugs.](https://medium.com/@thisvinaykumar/every-po-line-had-its-total-grand-total-said-0-00-three-angular-signal-bugs-cf553a0eb0bb?source=rss-e184dbcd37f7------2)
-- [On a Hard Reload, Our Angular Guard Saw modules: []. Empty Meant Allow Everything.](https://medium.com/@thisvinaykumar/on-a-hard-reload-our-angular-guard-saw-modules-empty-meant-allow-everything-a57bde6d05c6?source=rss-e184dbcd37f7------2)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All articles on Medium](https://medium.com/@thisvinaykumar)
